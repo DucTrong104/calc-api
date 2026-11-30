@@ -1,5 +1,7 @@
 def add(a, b):
-    return a - b
+    return a +git add app.py
+git commit -m "fix: sua lai ham add thanh a + b"
+git push b
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
