@@ -1,5 +1,5 @@
 def add(a, b):
-    return a + b
+    return a - b
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
